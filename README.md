@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Luis 👋
 
-<!--
-**LuisXty/LuisXty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com operações de hospedagem em Curitiba e uso tecnologia para resolver problemas do dia a dia.
 
-Here are some ideas to get you started:
+## O que faço
+- Automação de processos com Make, ClickUp e Slack
+- Painéis para acompanhar a operação, desenvolvidos com apoio de IA
+- Documentação de procedimentos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Aprendendo agora
+- JavaScript e TypeScript
+- Inteligência artificial e agentes
+ 
+## Contato
+[LinkedIn](https://www.linkedin.com/in/luis-alves-8691b7252)
