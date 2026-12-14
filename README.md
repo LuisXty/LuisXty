@@ -4,7 +4,7 @@ Trabalho com operações de hospedagem em Curitiba e uso tecnologia para resolve
 
 ## O que faço
 - Automação de processos com Make, ClickUp e Slack
-- Painéis para acompanhar a operação, desenvolvidos com apoio de IA
+- Painéis para acompanhar a operação
 - Documentação de procedimentos
 
 ## Aprendendo agora
